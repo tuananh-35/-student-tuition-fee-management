@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
 import Sidebar from "../components/Sidebar";
+import { API_BASE_URL } from "../services/api";
 
 export default function Tuition() {
 

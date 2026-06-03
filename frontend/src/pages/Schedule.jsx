@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from "react";
 import axios from "axios";
-
+import { API_BASE_URL } from "../services/api";
 import Sidebar from "../components/Sidebar";
 
 import FullCalendar from "@fullcalendar/react";
